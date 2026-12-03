@@ -77,23 +77,11 @@ I'm studying Software Engineering at Anhanguera and completed my Systems Develop
 
 ---
 
-## 🚀 Selected Projects
+## Featured project: Zypher
 
-**Zypher** is my personal portfolio and visual identity for software, AI and hardware experiments—not a registered company or a claim that every concept is complete.
+**[Open the portfolio](https://website-kohl-six-11.vercel.app/) · [Browse the source code](https://github.com/PHenriquen/Zypher)**
 
-### Public code
-
-| Project | What you can review |
-| --- | --- |
-| **[Zypher](https://github.com/PHenriquen/Zypher)** | Personal portfolio in Next.js and TypeScript, with project documentation and a reusable visual identity. |
-| **[Manopla Inteligente](https://github.com/PHenriquen/Manopla-Inteligente)** | ESP32 firmware, serial telemetry and a Three.js interface with simulated data. Physical assembly is not complete. |
-
-### Other selected projects
-
-- **VYSION (formerly S.V.I. 4.0)** — evolution of a team capstone at SENAI. The original project used serial sensor data and a Flask API; the newer version uses FastAPI for telemetry.
-- **SYGNAL** — local prototype for tracing development work, using GitHub webhooks to connect commits and pull requests with tasks. It is not a hosted SaaS.
-- **Ressonância Zero** — original 2D action game prototype in Godot and C#.
-
+I built this portfolio in Next.js and TypeScript. It brings project case studies, technical decisions and interactive demos together so visitors can see what already works and what is still experimental. The repository documents the design system and includes commands to run, type-check and build the site locally.
 
 ---
 
