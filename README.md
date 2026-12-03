@@ -14,7 +14,7 @@
     />
   </a>
 
-  <a href="https://www.linkedin.com/in/pedro-henrique-138aa2304/">
+  <a href="https://www.linkedin.com/in/pedronogueiradev/">
     <img
       src="https://img.shields.io/badge/LinkedIn-Pedro%20Nogueira-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
       alt="LinkedIn"
@@ -36,7 +36,7 @@
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p>
-Software Engineering undergraduate at Anhanguera and Systems Development Technician graduated from SENAI CTTI MG. I build practical software projects with a focus on backend, APIs, databases, local AI, IoT and software-hardware integration.
+I'm studying Software Engineering at Anhanguera and completed my Systems Development technical degree at SENAI CTTI MG. I build backend APIs and system integrations with Python, TypeScript and SQL. I'm looking for an internship or trainee role in software development.
 </p>
 
 <ul>
@@ -66,7 +66,7 @@ Software Engineering undergraduate at Anhanguera and Systems Development Technic
 
 ## 🧰 Core Stack & Technical Interests
 
-**Main focus:** backend engineering, APIs, databases and software integration. **Hands-on exploration:** local AI, embedded systems, web interfaces and game development.
+**Core stack:** Python, FastAPI, TypeScript, SQL, Git and automated testing. I also use C# and explore local AI and embedded systems in personal projects.
 
 <p align="center">
   <img
@@ -83,22 +83,17 @@ Software Engineering undergraduate at Anhanguera and Systems Development Technic
 
 ### Public code
 
-**[Zypher](https://github.com/PHenriquen/Zypher)** — Next.js/TypeScript portfolio and visual identity.  
-**[Manopla Inteligente](https://github.com/PHenriquen/Manopla-Inteligente)** — ESP32 firmware, serial telemetry protocol, OpenSCAD mechanics and interactive 3D engineering lab. Physical assembly is still in progress.
+| Project | What you can review |
+| --- | --- |
+| **[Zypher](https://github.com/PHenriquen/Zypher)** | Personal portfolio in Next.js and TypeScript, with project documentation and a reusable visual identity. |
+| **[Manopla Inteligente](https://github.com/PHenriquen/Manopla-Inteligente)** | ESP32 firmware, serial telemetry and a Three.js interface with simulated data. Physical assembly is not complete. |
 
-### Current work · private repositories
+### Other selected projects
 
-These are active or developing projects. Their source code is currently private, so external visitors may not be able to inspect the repositories.
+- **VYSION (formerly S.V.I. 4.0)** — evolution of a team capstone at SENAI. The original project used serial sensor data and a Flask API; the newer version uses FastAPI for telemetry.
+- **SYGNAL** — local prototype for tracing development work, using GitHub webhooks to connect commits and pull requests with tasks. It is not a hosted SaaS.
+- **Ressonância Zero** — original 2D action game prototype in Godot and C#.
 
-- **SYGNAL** — local-first project traceability: GitHub webhooks, task links and synchronization history. SaaS and native mobile client are future goals.
-- **ILLUME** — Windows desktop assistant with local models, voice experiments and permission-controlled actions.
-- **S.V.I. 4.0** — industrial monitoring prototype connecting ESP32, FastAPI, telemetry and a web dashboard.
-- **Elume Achados** — product-curation website; a simple authenticated catalog manager is the next major feature.
-- **Ressonância Zero** — original 2D action game in pre-production, centered on waves, rhythm, builds and two characters.
-
-### Planned experiments
-
-**WARDEN** (local file-integrity prototype), **ApexOS** (distributed infrastructure), **OmniData** (data science) and physical prototypes **VYSION**, **Garra Arc** and **Mark I** remain experimental; VYSION has a simulated telemetry interface and WARDEN has browser-local SHA-256 verification. These are not completed devices or a full security platform.
 
 ---
 
